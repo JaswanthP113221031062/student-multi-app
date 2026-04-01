@@ -6,16 +6,21 @@
 <body>
 
 <h1>Student App</h1>
+
 <ul id="list"></ul>
-<button onclick="addStudent()">Add</button>
 
 <script>
 let students = ["Arun", "Vijay"];
+
 let list = document.getElementById("list");
 
 students.forEach(s => {
     let li = document.createElement("li");
     li.innerText = s;
+
+    // 👉 Click panna delete aagum
+    li.onclick = () => li.remove();
+
     list.appendChild(li);
 });
 </script>
